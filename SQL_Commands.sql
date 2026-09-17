@@ -1,3 +1,5 @@
+-- There some command in sql with mysql
+
 CREATE DATABASE instagram;
 USE instagram;
 

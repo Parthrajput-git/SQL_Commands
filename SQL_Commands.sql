@@ -85,6 +85,9 @@ RENAME TO user;
 ALTER TABLE user
 CHANGE COLUMN followers subs INT;
 
+SELECT * FROM student
+WHERE name="Mona" OR name="Pihu";
+
 
 
 

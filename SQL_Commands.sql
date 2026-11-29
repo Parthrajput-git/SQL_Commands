@@ -38,8 +38,10 @@ VALUES
 (03,"Hello programers",3),
 (04,"This is my fisrt post",4);
 
-
-
+UPDATE * FROM user
+SET followers=600
+WHERE id=1;
+  
 SELECT * FROM post; 
 
 SELECT content, user_id FROM post;
